@@ -1,0 +1,18 @@
+name: ClickToMe
+version: 1.0
+main: io.github.dont65.clicktome.ClickToMe
+author: dont65.github.io
+api-version: 1.13
+depend: [PlaceholderAPI]
+
+commands:
+  clicktome:
+    description: Основная команда плагина
+    aliases: [ctm]
+    permission: clicktome.admin
+    permission-message: "&cУ вас нет прав на использование этой команды."
+
+permissions:
+  clicktome.admin:
+    description: Доступ к перезагрузке плагина
+    default: op
